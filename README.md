@@ -2,7 +2,7 @@
 
 输入汉字，念成潮州话。本版先做**读书音（文读）**，日常口语（白读）版随后推出。
 
-模型下载：[Hugging Face · Joshlabsapp/TeoRead-TTS](https://huggingface.co/Joshlabsapp/TeoRead-TTS)
+模型下载：[Hugging Face · Joshlabsapp/TeoRead-TTS](https://huggingface.co/Joshlabsapp/TeoRead-TTS) · [魔搭 · JoshLabs/TeoRead-TTS](https://modelscope.cn/models/JoshLabs/TeoRead-TTS)
 
 TeoRead TTS turns Chinese text into Teochew (Chaozhou) speech. This first release focuses on **literary pronunciation** (文读), the formal register for reading written text aloud; a colloquial (白读) version will follow.
 
@@ -48,6 +48,10 @@ python infer.py "耶和华是我的牧者，我必不致缺乏。" out.wav
 
 - 换音色：第三个参数给一段 3–10 秒参考录音，例如 `prompts/male.wav`。
 - 支持 CUDA、Apple Silicon（MPS）和 CPU。
+
+## 联系 Contact
+
+合作、问题反馈、读音纠错：**hello@joshlabs.app**
 
 ## 致谢
 
